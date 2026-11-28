@@ -2,6 +2,16 @@
 
 items:
   - date: "Oct 2026"
+    icon: "🌟"
+    body: |
+      I was selected as a [2027 EECS Rising Star in Machine Learning](https://risingstars.cs.washington.edu/) and will attend the Rising Stars workshop in Seattle, WA.
+
+  - date: "Oct 2026"
+    icon: "🚀"
+    body: |
+      I was selected as one of 10,000 researchers worldwide for [Google Antigravity's scientific research initiative](https://antigravity.google/use-cases/science/) to build uncertainty-aware clinical AI agents with Gemini.
+
+  - date: "Oct 2026"
     icon: "🏆"
     body: |
       My proposal, “When Should Clinical AI Agents Act? Uncertainty-Aware Delegation for Reliable Decision-Making,” was selected for [Anthropic’s AI for Science program](https://www.anthropic.com/news/ai-for-science-program), receiving $5,000 in credits to support research on trustworthy AI agents for clinical workflow. Read more in the [WashU McKelvey Engineering press release](https://engineering.washu.edu/news/2026/Xu-selected-for-Anthropic-AI-for-Science-program.html).
