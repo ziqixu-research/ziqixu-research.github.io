@@ -72,6 +72,7 @@ themes:
         buttons:
           - { label: "DOI", url: "https://doi.org/10.1227/neu.0000000000004195" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1227/neu.0000000000004195/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/ziqixu-research/mhealth-spine-recovery" }
 
       - badge: "Neurosurgery"
         image: selected_publication_4.png
@@ -82,6 +83,7 @@ themes:
           - { label: "ABS", url: "https://journals.lww.com/neurosurgery/abstract/2024/09000/preoperative_mobile_health_data_improve.17.aspx" }
           - { label: "DOI", url: "https://doi.org/10.1227/neu.0000000000002911" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1227/neu.0000000000002911/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/ziqixu-research/mhealth-spine-recovery" }
 
       - badge: "ACM TCH 2026"
         image: selected_publication_9.svg

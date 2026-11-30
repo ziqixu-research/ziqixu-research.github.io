@@ -9,8 +9,9 @@ permalink: /publication/2026-08-18-wearable-monitoring-lumbar-recovery-neurosurg
 date: 2026-08-18
 venue: 'Neurosurgery'
 paperurl: 'https://doi.org/10.1227/neu.0000000000004195'
+codeurl: 'https://github.com/ziqixu-research/mhealth-spine-recovery'
 citation: 'Neurosurgery. doi:10.1227/neu.0000000000004195'
 ---
-<a href='https://doi.org/10.1227/neu.0000000000004195'>Download paper here</a>
+<a href='https://doi.org/10.1227/neu.0000000000004195'>Download paper here</a> | <a href='https://github.com/ziqixu-research/mhealth-spine-recovery'>Code</a> (12-month outcomes)
 
 Recommended citation: Neurosurgery. doi:10.1227/neu.0000000000004195

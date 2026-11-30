@@ -9,8 +9,9 @@ permalink: /publication/2024-09-01-preop-mhealth-lumbar-neurosurg-2024
 date: 2024-09-01
 venue: 'Neurosurgery'
 paperurl: 'https://doi.org/10.1227/neu.0000000000002911'
+codeurl: 'https://github.com/ziqixu-research/mhealth-spine-recovery'
 citation: 'Neurosurgery 95 (3), 617–626.'
 ---
-<a href='https://doi.org/10.1227/neu.0000000000002911'>Download paper here</a>
+<a href='https://doi.org/10.1227/neu.0000000000002911'>Download paper here</a> | <a href='https://github.com/ziqixu-research/mhealth-spine-recovery'>Code</a> (1-month outcomes)
 
 Recommended citation: Neurosurgery 95 (3), 617–626.
