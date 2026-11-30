@@ -171,6 +171,7 @@ themes:
           - { label: "ABS", url: "https://dl.acm.org/doi/10.1145/3580305.3599774" }
           - { label: "DOI", url: "https://doi.org/10.1145/3580305.3599774" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1145/3580305.3599774/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/xuebing1234/tvae" }
 
       - badge: "Artif. Organs 2023"
         image: selected_publication_14.svg
