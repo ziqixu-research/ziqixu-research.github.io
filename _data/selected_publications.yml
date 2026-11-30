@@ -59,6 +59,7 @@ themes:
           - { label: "DOI", url: "https://doi.org/10.1145/3659628" }
           - { label: "PDF", url: "https://dl.acm.org/doi/pdf/10.1145/3659628" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1145/3659628/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/ziqixu-research/m3tl-spine-surgery" }
 
       - badge: "Neurosurgery"
         badge_sub: "2026"
