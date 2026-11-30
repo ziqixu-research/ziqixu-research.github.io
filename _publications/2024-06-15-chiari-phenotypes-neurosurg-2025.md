@@ -9,8 +9,9 @@ permalink: /publication/2024-06-15-chiari-phenotypes-neurosurg-2025
 date: 2024-06-15
 venue: 'Neurosurgery'
 paperurl: 'https://doi.org/10.1227/neu.0000000000003249'
+codeurl: 'https://github.com/ziqixu-research/chiari-phenotypes'
 citation: 'Neurosurgery 96 (6), 1341–1352.'
 ---
-<a href='https://doi.org/10.1227/neu.0000000000003249'>Download paper here</a>
+<a href='https://doi.org/10.1227/neu.0000000000003249'>Download paper here</a> | <a href='https://github.com/ziqixu-research/chiari-phenotypes'>Code</a>
 
 Recommended citation: Neurosurgery 96 (6), 1341–1352.

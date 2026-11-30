@@ -127,6 +127,7 @@ themes:
           - { label: "ABS", url: "https://journals.lww.com/neurosurgery/abstract/2025/06000/using_artificial_intelligence_to_identify_three.20.aspx" }
           - { label: "DOI", url: "https://doi.org/10.1227/neu.0000000000003249" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1227/neu.0000000000003249/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/ziqixu-research/chiari-phenotypes" }
 
       - badge: "Nature Communications"
         featured: true
