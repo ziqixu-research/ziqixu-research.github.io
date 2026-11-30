@@ -160,6 +160,7 @@ themes:
           - { label: "DOI", url: "https://doi.org/10.18653/v1/2025.findings-acl.27" }
           - { label: "PDF", url: "https://aclanthology.org/2025.findings-acl.27.pdf" }
           - { label: "BIB", url: "https://aclanthology.org/2025.findings-acl.27.bib" }
+          - { label: "CODE", url: "https://github.com/bcwarner/sts-select" }
 
       - badge: "KDD 2023"
         image: selected_publication_13.svg
