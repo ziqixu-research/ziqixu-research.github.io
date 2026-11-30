@@ -29,6 +29,7 @@ themes:
           - { label: "DOI", url: "https://doi.org/10.1145/3729488" }
           - { label: "PDF", url: "https://dl.acm.org/doi/pdf/10.1145/3729488" }
           - { label: "BIB", url: "https://api.crossref.org/works/10.1145/3729488/transform/application/x-bibtex" }
+          - { label: "CODE", url: "https://github.com/ziqixu-research/uncertainty-aware-ppsp" }
 
       - badge: "ACL 2026"
         featured: true

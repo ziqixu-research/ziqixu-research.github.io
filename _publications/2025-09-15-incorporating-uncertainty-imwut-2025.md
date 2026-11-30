@@ -9,8 +9,9 @@ permalink: /publication/2025-09-15-incorporating-uncertainty-imwut-2025
 date: 2025-09-15
 venue: 'Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)'
 paperurl: 'https://doi.org/10.1145/3729488'
+codeurl: 'https://github.com/ziqixu-research/uncertainty-aware-ppsp'
 citation: 'Ubicomp / ISWC 2025.'
 ---
-<a href='https://doi.org/10.1145/3729488'>Download paper here</a>
+<a href='https://doi.org/10.1145/3729488'>Download paper here</a> | <a href='https://github.com/ziqixu-research/uncertainty-aware-ppsp'>Code</a>
 
 Recommended citation: Ubicomp / ISWC 2025.

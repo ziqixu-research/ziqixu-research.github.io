@@ -42,5 +42,8 @@
     {%- if p.highlight -%}
     <span class="pub-item__highlight"> {{ p.highlight }}</span>
     {%- endif -%}
+    {%- if p.codeurl and p.codeurl != "" -%}
+    {{ ' ' }}<a class="pub-item__code" href="{{ p.codeurl }}" rel="noopener noreferrer">[code]</a>
+    {%- endif -%}
   </span>
 </p>
