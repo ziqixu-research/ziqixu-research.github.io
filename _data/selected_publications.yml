@@ -42,6 +42,7 @@ themes:
           - { label: "DOI", url: "https://doi.org/10.18653/v1/2026.acl-long.1567" }
           - { label: "PDF", url: "https://aclanthology.org/2026.acl-long.1567.pdf" }
           - { label: "BIB", url: "https://aclanthology.org/2026.acl-long.1567.bib" }
+          - { label: "CODE", url: "https://github.com/sizhe04/CURA" }
 
   - id: mobile-sensing
     title: "Multimodal Mobile Sensing & Wearables"
